@@ -58,9 +58,9 @@ export const curriculum: Track[] = [
     title: 'Ferramentas',
     color: '#00b894',
     topics: [
-      { id: 'git', title: 'Git & GitHub', summary: 'Commit, branch, merge, rebase, reset, PR' },
-      { id: 'linux', title: 'Linux & shell', summary: 'Arquivos, permissões, pipes, processos' },
-      { id: 'docker', title: 'Docker', summary: 'Imagem vs container, camadas, volumes, redes, compose' },
+      { id: 'git', title: 'Git & GitHub', summary: 'Commit, branch, merge, rebase, reset, PR', load: () => import('./modules/git') },
+      { id: 'linux', title: 'Linux & shell', summary: 'Arquivos, permissões, pipes, processos', load: () => import('./modules/linux') },
+      { id: 'docker', title: 'Docker', summary: 'Imagem vs container, camadas, volumes, redes, compose', load: () => import('./modules/docker') },
     ],
   },
   {
