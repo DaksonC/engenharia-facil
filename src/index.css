@@ -661,3 +661,29 @@ td.anomalia { background: #5a1f1a; color: #ffb3a7; font-weight: 700; }
 .resp-c.voce { background: #2a2350; border-color: var(--accent); } .resp-c.nuvem { background: #12263d; border-color: #3b82f6; }
 .resp-c small { opacity: .8; }
 @media (max-width: 900px) { .vpc-cfg, .vpc-grid, .iam-pols, .resp-grid { grid-template-columns: 1fr; } }
+
+/* ---------- Terraform ---------- */
+.tf-cols { display: grid; grid-template-columns: 1.1fr 1fr 1.1fr; gap: 12px; margin: 12px 0; }
+.tf-col h4 { margin: 0 0 6px; font-size: .9rem; } .tf-col h4 small { color: #8a90a6; font-weight: 400; }
+.tf-code > .tf-bloco { padding: 0; border: 0; }
+.tf-bloco > div { white-space: pre; padding: 1px 8px; border-left: 3px solid transparent; transition: background .3s; }
+.tf-bloco { margin-bottom: 8px; }
+.tf-bloco .add, .lg.tf-add { background: #12301f; border-left-color: var(--ok); }
+.tf-bloco .mud, .lg.tf-mud { background: #3d3410; border-left-color: var(--warn); }
+.tf-bloco .rep, .lg.tf-rep { background: #3d2210; border-left-color: #ff9f43; }
+.tf-bloco .del, .lg.tf-del { background: #3a1620; border-left-color: var(--bad); text-decoration: line-through; }
+.tf-col .code.small > div.pop-in { white-space: pre; margin-bottom: 6px; }
+.tf-real { display: flex; flex-direction: column; gap: 6px; min-height: 80px; }
+.tf-res { display: flex; gap: 8px; align-items: center; background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: .78rem; }
+.tf-res > div:last-child { display: flex; flex-direction: column; }
+.tf-res small { color: #8a90a6; font-size: .7rem; }
+.tf-res.novo { animation: popIn .4s backwards; border-color: var(--ok); }
+.tf-res.alt { border-color: var(--warn); animation: flash .8s; }
+.tf-res.orfao { border-color: var(--bad); border-style: dashed; }
+.orfao-t { color: var(--bad) !important; }
+.tf-ico { font-size: 1.4rem; }
+.tf-mod { border: 2px dashed var(--accent); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 10px; animation: fadeIn .3s; }
+.tf-mod-t { font-weight: 700; } .tf-mod-t small { color: #8a90a6; font-weight: 400; margin-left: 6px; }
+.tf-mod-row { display: flex; gap: 8px; flex-wrap: wrap; }
+@media (max-width: 1000px) { .tf-cols { grid-template-columns: 1fr; } }
+.tf-lock { color: var(--warn); font-size: .8rem; margin-left: 6px; }
