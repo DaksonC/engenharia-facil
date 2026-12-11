@@ -1,0 +1,94 @@
+import type { ComponentType } from 'react'
+
+export interface Topic {
+  id: string
+  title: string
+  summary: string
+  /** Carregado sob demanda; ausente = módulo ainda não construído */
+  load?: () => Promise<{ default: ComponentType }>
+}
+
+export interface Track {
+  id: string
+  title: string
+  color: string
+  topics: Topic[]
+}
+
+export const curriculum: Track[] = [
+  {
+    id: 'fundamentos',
+    title: 'Fundamentos',
+    color: '#7c5cff',
+    topics: [
+      {
+        id: 'estruturas-de-dados',
+        title: 'Estruturas de dados',
+        summary: 'Pilha, fila, árvore binária de busca, hash table, heap, grafo',
+        load: () => import('./modules/estruturas'),
+      },
+      { id: 'algoritmos', title: 'Algoritmos', summary: 'Big-O, ordenação, busca binária, BFS/DFS, Dijkstra, DP' },
+      { id: 'redes', title: 'Redes', summary: 'TCP/UDP, DNS, HTTP, TLS, REST vs gRPC vs WebSocket' },
+      { id: 'sistemas-operacionais', title: 'Sistemas operacionais', summary: 'Processos, threads, deadlock, race condition' },
+    ],
+  },
+  {
+    id: 'ferramentas',
+    title: 'Ferramentas',
+    color: '#00b894',
+    topics: [
+      { id: 'git', title: 'Git & GitHub', summary: 'Commit, branch, merge, rebase, reset, PR' },
+      { id: 'linux', title: 'Linux & shell', summary: 'Arquivos, permissões, pipes, processos' },
+      { id: 'docker', title: 'Docker', summary: 'Imagem vs container, camadas, volumes, redes, compose' },
+    ],
+  },
+  {
+    id: 'dados',
+    title: 'Dados',
+    color: '#0984e3',
+    topics: [
+      { id: 'sql', title: 'Bancos relacionais', summary: 'Joins, índices B-tree, transações, ACID, isolamento' },
+      { id: 'modelagem', title: 'Modelagem de dados', summary: '1:1, 1:N, N:N, normalização, desnormalização' },
+      { id: 'nosql', title: 'NoSQL', summary: 'MongoDB, Cassandra/DynamoDB, Neo4j, teorema CAP' },
+      { id: 'redis', title: 'Redis', summary: 'Tipos, TTL, cache-aside, pub/sub, locks' },
+    ],
+  },
+  {
+    id: 'mensageria',
+    title: 'Mensageria e distribuídos',
+    color: '#e17055',
+    topics: [
+      { id: 'rabbitmq', title: 'RabbitMQ', summary: 'Exchanges, filas, ack/nack, dead-letter' },
+      {
+        id: 'kafka',
+        title: 'Kafka',
+        summary: 'Tópicos, partições, offsets, consumer groups',
+        load: () => import('./modules/kafka'),
+      },
+      { id: 'padroes-distribuidos', title: 'Padrões distribuídos', summary: 'Idempotência, retry, circuit breaker, saga, outbox' },
+    ],
+  },
+  {
+    id: 'infra',
+    title: 'Infra e nuvem',
+    color: '#fdcb6e',
+    topics: [
+      { id: 'kubernetes', title: 'Kubernetes', summary: 'Pods, deployments, services, scaling, self-healing' },
+      { id: 'cicd', title: 'CI/CD', summary: 'Pipelines, blue-green, canary' },
+      { id: 'cloud', title: 'Cloud (AWS)', summary: 'VPC, subnets, EC2, S3, IAM, load balancer' },
+      { id: 'terraform', title: 'Terraform', summary: 'Providers, resources, state, plan vs apply, módulos' },
+      { id: 'observabilidade', title: 'Observabilidade', summary: 'Logs, métricas, traces, alertas' },
+    ],
+  },
+  {
+    id: 'arquitetura',
+    title: 'Arquitetura',
+    color: '#e84393',
+    topics: [
+      { id: 'design-de-sistemas', title: 'Design de sistemas', summary: 'Monolito vs microsserviços, cache, sharding, replicação' },
+      { id: 'boas-praticas', title: 'Boas práticas', summary: 'SOLID, design patterns, pirâmide de testes' },
+    ],
+  },
+]
+
+export const allTopics = curriculum.flatMap((t) => t.topics.map((topic) => ({ ...topic, track: t })))
