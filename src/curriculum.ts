@@ -107,7 +107,7 @@ export const curriculum: Track[] = [
     color: '#e84393',
     topics: [
       { id: 'design-de-sistemas', title: 'Design de sistemas', summary: 'Monolito vs microsserviços, cache, sharding, replicação', load: () => import('./modules/design-de-sistemas') },
-      { id: 'boas-praticas', title: 'Boas práticas', summary: 'SOLID, design patterns, pirâmide de testes' },
+      { id: 'boas-praticas', title: 'Boas práticas', summary: 'SOLID, design patterns, pirâmide de testes', load: () => import('./modules/boas-praticas') },
     ],
   },
 ]

@@ -758,3 +758,22 @@ td.anomalia { background: #5a1f1a; color: #ffb3a7; font-weight: 700; }
 .est-in { display: flex; justify-content: space-between; gap: 10px; align-items: center; margin-bottom: 6px; font-size: .88rem; }
 .est-in input { width: 140px; }
 @media (max-width: 800px) { .rep-area { grid-template-columns: 1fr; } }
+
+/* ---------- Boas práticas ---------- */
+.bp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.bp-cols h4 { margin: 4px 0 8px; }
+.bp-code > div { white-space: pre; }
+.bp-mod { background: #12301f; border-left: 3px solid var(--ok) !important; }
+.bp-ruim { color: var(--bad); } .bp-bom { color: var(--ok); }
+.bp-arquivos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.bp-arq { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; display: flex; flex-direction: column; gap: 2px; font-size: .78rem; }
+.bp-arq code { font-size: .7rem; color: #b8bdd2; }
+.bp-arq small { color: #8a90a6; }
+.bp-arq.novo { border-color: var(--ok); animation: popIn .4s; } .bp-arq.novo small { color: var(--ok); }
+.bp-pir svg { width: 100%; max-width: 340px; display: block; margin: 0 auto; }
+.bp-camada { transition: all .4s; }
+.bp-pt { fill: #0b0d12; font-size: 12px; font-weight: 700; }
+.bp-pre { white-space: pre; padding: 10px 14px; }
+.bp-depois { border-color: var(--ok); }
+.chip.bp-errado { border-color: var(--bad); color: var(--bad); animation: shake .4s; }
+@media (max-width: 900px) { .bp-cols { grid-template-columns: 1fr; } }
