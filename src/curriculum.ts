@@ -21,7 +21,7 @@ export const curriculum: Track[] = [
     title: 'Trilha 0 · Primeiros passos',
     color: '#55efc4',
     topics: [
-      { id: 'computador', title: 'Como o computador funciona', summary: 'CPU, memória, disco, sistema operacional, bits e bytes' },
+      { id: 'computador', title: 'Como o computador funciona', summary: 'CPU, memória, disco, sistema operacional, bits e bytes', load: () => import('./modules/computador') },
       {
         id: 'internet',
         title: 'Como a internet funciona',
@@ -34,7 +34,7 @@ export const curriculum: Track[] = [
         summary: 'Variáveis, condicionais, laços, executados passo a passo',
         load: () => import('./modules/logica'),
       },
-      { id: 'api', title: 'O que é uma API', summary: 'Pedidos e respostas entre sistemas, JSON, REST' },
+      { id: 'api', title: 'O que é uma API', summary: 'Pedidos e respostas entre sistemas, JSON, REST', load: () => import('./modules/api') },
     ],
   },
   {

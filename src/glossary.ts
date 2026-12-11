@@ -146,4 +146,10 @@ export const glossario: Record<string, Termo> = {
     analogia: 'Apertar o botão do elevador várias vezes: ele vem uma vez só. Ao contrário de pagar um boleto duas vezes.',
     topico: 'kafka',
   },
+  cpu: { termo: 'CPU (processador)', definicao: 'Peça que executa as instruções dos programas, fazendo bilhões de operações simples por segundo.', analogia: 'A pessoa que faz as contas no escritório.', topico: 'computador' },
+  ram: { termo: 'Memória RAM', definicao: 'Memória de trabalho rápida e temporária: o conteúdo some quando o computador desliga.', analogia: 'A mesa de trabalho: o que está nela você pega na hora, mas é limpa no fim do dia.', topico: 'computador' },
+  so: { termo: 'Sistema operacional', definicao: 'Software que gerencia o hardware e os programas: processos, memória, arquivos e dispositivos (Linux, Windows, macOS).', analogia: 'O gerente do escritório, que distribui mesas, horários e salas.', topico: 'computador' },
+  bit: { termo: 'Bit e byte', definicao: 'Bit é a menor unidade de informação (0 ou 1). Um byte são 8 bits, com 256 combinações possíveis.', analogia: 'Um interruptor de luz (bit) e um painel de 8 interruptores (byte).', topico: 'computador' },
+  rest: { termo: 'REST', definicao: 'Estilo de API em que cada recurso tem um endereço (/clientes/2) e os métodos HTTP dizem a ação (GET, POST, PUT, DELETE).', analogia: 'Um cardápio padronizado: todo garçom entende "pedir", "trocar" e "cancelar" do mesmo jeito.', topico: 'api' },
+  json: { termo: 'JSON', definicao: 'Formato de texto para trocar dados entre sistemas, com pares chave-valor: {"nome": "Ana"}.', analogia: 'Um formulário preenchido: cada campo tem um nome e um valor.', topico: 'api' },
 }
