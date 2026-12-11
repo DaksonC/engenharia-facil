@@ -818,3 +818,16 @@ td.anomalia { background: #5a1f1a; color: #ffb3a7; font-weight: 700; }
 .ml-u { width: 100%; background: #0b0d12; border-radius: 8px; margin-top: 8px; }
 .ml-btr { fill: #a29bfe; } .ml-bte { fill: #ff9f43; opacity: .6; } .ml-bte.sel { opacity: 1; stroke: #fff; }
 @media (max-width: 900px) { .ml-grid { grid-template-columns: 1fr; } }
+.nn-grid { grid-template-columns: 1fr 1fr; align-items: start; }
+.nn-fio { transition: all .3s; }
+.nn-in { fill: #1b2030; stroke: #5b8def; stroke-width: 2; } .nn-in.on { fill: #24407a; }
+.nn-neu { fill: #2a2350; stroke: #a29bfe; stroke-width: 2.5; }
+.nn-hid { fill: #1b2030; stroke: #fdcb6e; stroke-width: 2; }
+.nn-out { stroke: #55efc4; stroke-width: 2.5; transition: fill .3s; }
+.nn-t { fill: #e8eaf3; font-size: 12px; font-weight: 700; } .nn-t2 { fill: #9aa0b4; font-size: 10px; }
+.nn-w { fill: #c7cbe0; font-size: 11px; font-family: ui-monospace, monospace; }
+.nn-front { stroke: #fdcb6e; stroke-width: 2.5; stroke-dasharray: 6 4; }
+.nn-pt { stroke-width: 2.5; } .nn-pt.y1 { fill: #1d5a45; stroke: #55efc4; } .nn-pt.y0 { fill: #5a1d24; stroke: #ff7675; }
+.nn-pt.erro { stroke: #fff; stroke-dasharray: 3 2; animation: pulseTxt 1s infinite; }
+.nn-tab { font-size: .8rem; }
+.nn-canvas { width: 100%; max-width: 340px; border-radius: 10px; border: 1px solid var(--line); image-rendering: pixelated; display: block; }
