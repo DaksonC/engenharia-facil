@@ -94,7 +94,7 @@ export const curriculum: Track[] = [
     title: 'Infra e nuvem',
     color: '#fdcb6e',
     topics: [
-      { id: 'kubernetes', title: 'Kubernetes', summary: 'Pods, deployments, services, scaling, self-healing' },
+      { id: 'kubernetes', title: 'Kubernetes', summary: 'Pods, deployments, services, scaling, self-healing', load: () => import('./modules/kubernetes') },
       { id: 'cicd', title: 'CI/CD', summary: 'Pipelines, blue-green, canary' },
       { id: 'cloud', title: 'Cloud (AWS)', summary: 'VPC, subnets, EC2, S3, IAM, load balancer' },
       { id: 'terraform', title: 'Terraform', summary: 'Providers, resources, state, plan vs apply, módulos' },
