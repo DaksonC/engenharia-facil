@@ -118,7 +118,7 @@ export const curriculum: Track[] = [
       { id: 'ia-historia', title: 'História da IA', summary: 'De Turing ao ChatGPT: regras, invernos, deep learning e por que agora', load: () => import('./modules/ia-historia') },
       { id: 'ia-ml', title: 'Aprendizado de máquina', summary: 'Dados, treino, função de erro, gradiente, overfitting', load: () => import('./modules/ia-ml') },
       { id: 'ia-redes-neurais', title: 'Redes neurais', summary: 'Neurônio, camadas, ativação, backpropagation, deep learning', load: () => import('./modules/ia-redes-neurais') },
-      { id: 'ia-transformers', title: 'Transformers e LLMs', summary: 'Tokens, embeddings, atenção, geração token a token, temperatura' },
+      { id: 'ia-transformers', title: 'Transformers e LLMs', summary: 'Tokens, embeddings, atenção, geração token a token, temperatura', load: () => import('./modules/ia-transformers') },
       { id: 'ia-fundacao', title: 'Modelos de fundação', summary: 'Pré-treino, fine-tuning, RLHF, leis de escala, prompting' },
       { id: 'ia-rag-agentes', title: 'RAG e agentes', summary: 'Busca vetorial, janela de contexto, ferramentas, loop de agente' },
       { id: 'ia-llmops', title: 'LLMOps', summary: 'Avaliação, custo, latência, cache, guardrails, monitoramento' },
