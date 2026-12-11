@@ -859,3 +859,25 @@ td.anomalia { background: #5a1f1a; color: #ffb3a7; font-weight: 700; }
 .cursor { animation: pulseTxt 1s infinite; color: #a29bfe; }
 .tk i { position: static; margin: 0 1px 0 0; font-size: .75rem; }
 textarea { background: #0b0d12; color: var(--text, #e8eaf3); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-family: ui-monospace, monospace; }
+.fd-pipe { display: flex; flex-wrap: wrap; align-items: center; margin-bottom: 12px; row-gap: 10px; }
+.fd-step-wrap { display: flex; align-items: center; }
+.fd-step { display: flex; flex-direction: column; align-items: center; gap: 2px; background: var(--panel2); border: 2px solid var(--line); border-radius: 12px; padding: 10px 14px; min-width: 170px; color: inherit; opacity: .55; transition: all .3s; }
+.fd-step.on { opacity: 1; border-color: #a29bfe; } .fd-step.cur { box-shadow: 0 0 16px #a29bfe66; background: #2a2350; }
+.fd-step small { color: #9aa0b4; font-weight: 400; }
+.fd-chat { display: flex; flex-direction: column; gap: 8px; background: #0b0d12; border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.fd-r.base { border-color: #636e72; } .fd-r.sft { border-color: #fdcb6e; } .fd-r.rlhf { border-color: #55efc4; }
+.fd-r { max-width: 90%; }
+.fd-rlhf { margin-top: 14px; }
+.fd-par { margin-bottom: 10px; }
+.fd-ab { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 4px; }
+.fd-op { text-align: left; background: var(--panel2); border: 2px solid var(--line); color: inherit; font-weight: 400; font-size: .85rem; line-height: 1.35; }
+.fd-op.ok { border-color: var(--ok); background: #12301f; } .fd-op.bad { border-color: var(--warn); background: #3d3410; }
+.esc-c { fill: none; stroke: #4b5373; stroke-width: 1.5; } .esc-c.sel { stroke: #a29bfe; stroke-width: 3; }
+.esc-fronteira { fill: none; stroke: #fdcb6e; stroke-width: 2; stroke-dasharray: 6 4; }
+.esc-pt { fill: #55efc4; stroke: #fff; stroke-width: 2; transition: all .2s; }
+.fd-ops { display: flex; flex-direction: column; gap: 8px; }
+.fd-opc { background: var(--panel2); border: 2px solid var(--line); border-radius: 10px; padding: 8px 12px; opacity: .5; transition: all .3s; display: flex; flex-direction: column; gap: 2px; }
+.fd-opc.on { opacity: 1; border-color: var(--ok); }
+.fd-opc small { color: #9aa0b4; } .fd-custo { font-size: .75rem; color: #fdcb6e; }
+.fd-opc .tag { background: var(--ok); color: #0b0d12; font-size: .65rem; padding: 1px 6px; border-radius: 6px; margin-left: 6px; }
+@media (max-width: 800px) { .fd-ab { grid-template-columns: 1fr; } }
