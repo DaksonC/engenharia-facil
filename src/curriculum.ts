@@ -68,10 +68,10 @@ export const curriculum: Track[] = [
     title: 'Dados',
     color: '#0984e3',
     topics: [
-      { id: 'sql', title: 'Bancos relacionais', summary: 'Joins, índices B-tree, transações, ACID, isolamento' },
-      { id: 'modelagem', title: 'Modelagem de dados', summary: '1:1, 1:N, N:N, normalização, desnormalização' },
-      { id: 'nosql', title: 'NoSQL', summary: 'MongoDB, Cassandra/DynamoDB, Neo4j, teorema CAP' },
-      { id: 'redis', title: 'Redis', summary: 'Tipos, TTL, cache-aside, pub/sub, locks' },
+      { id: 'sql', title: 'Bancos relacionais', summary: 'Joins, índices B-tree, transações, ACID, isolamento', load: () => import('./modules/sql') },
+      { id: 'modelagem', title: 'Modelagem de dados', summary: '1:1, 1:N, N:N, normalização, desnormalização', load: () => import('./modules/modelagem') },
+      { id: 'nosql', title: 'NoSQL', summary: 'MongoDB, Cassandra/DynamoDB, Neo4j, teorema CAP', load: () => import('./modules/nosql') },
+      { id: 'redis', title: 'Redis', summary: 'Tipos, TTL, cache-aside, pub/sub, locks', load: () => import('./modules/redis') },
     ],
   },
   {
