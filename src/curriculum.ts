@@ -116,7 +116,7 @@ export const curriculum: Track[] = [
     color: '#a29bfe',
     topics: [
       { id: 'ia-historia', title: 'História da IA', summary: 'De Turing ao ChatGPT: regras, invernos, deep learning e por que agora', load: () => import('./modules/ia-historia') },
-      { id: 'ia-ml', title: 'Aprendizado de máquina', summary: 'Dados, treino, função de erro, gradiente, overfitting' },
+      { id: 'ia-ml', title: 'Aprendizado de máquina', summary: 'Dados, treino, função de erro, gradiente, overfitting', load: () => import('./modules/ia-ml') },
       { id: 'ia-redes-neurais', title: 'Redes neurais', summary: 'Neurônio, camadas, ativação, backpropagation, deep learning' },
       { id: 'ia-transformers', title: 'Transformers e LLMs', summary: 'Tokens, embeddings, atenção, geração token a token, temperatura' },
       { id: 'ia-fundacao', title: 'Modelos de fundação', summary: 'Pré-treino, fine-tuning, RLHF, leis de escala, prompting' },

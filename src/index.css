@@ -806,3 +806,15 @@ td.anomalia { background: #5a1f1a; color: #ffb3a7; font-weight: 700; }
 .ia-msg.eu { align-self: flex-end; background: var(--accent); color: #fff; } .ia-msg.eliza { align-self: flex-start; background: var(--panel2); border: 1px solid var(--line); font-family: ui-monospace, monospace; }
 .ia-msg small { font-size: .66rem; color: #8a90a6; margin-top: 3px; }
 @media (max-width: 900px) { .ia-card { grid-template-columns: 1fr; } }
+.ml-grid { grid-template-columns: 1.5fr 1fr; align-items: start; }
+.ml-svg { width: 100%; background: #0b0d12; border-radius: 10px; border: 1px solid var(--line); }
+.ml-ax { fill: #6b7290; font-size: 11px; }
+.ml-pt { fill: #a29bfe; stroke: #fff; stroke-width: 1; }
+.ml-teste { fill: none; stroke: #ff9f43; stroke-width: 1.5; }
+.ml-res { stroke: #ff6b6b; stroke-width: 1.5; opacity: .7; }
+.ml-linha { stroke: #55efc4; stroke-width: 3; fill: none; transition: all .07s; }
+.ml-verdade { fill: none; stroke: #6b7290; stroke-width: 2; stroke-dasharray: 5 4; }
+.ml-loss { width: 100%; height: 80px; background: #0b0d12; border-radius: 8px; border: 1px solid var(--line); }
+.ml-u { width: 100%; background: #0b0d12; border-radius: 8px; margin-top: 8px; }
+.ml-btr { fill: #a29bfe; } .ml-bte { fill: #ff9f43; opacity: .6; } .ml-bte.sel { opacity: 1; stroke: #fff; }
+@media (max-width: 900px) { .ml-grid { grid-template-columns: 1fr; } }
