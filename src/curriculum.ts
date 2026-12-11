@@ -110,6 +110,20 @@ export const curriculum: Track[] = [
       { id: 'boas-praticas', title: 'Boas práticas', summary: 'SOLID, design patterns, pirâmide de testes', load: () => import('./modules/boas-praticas') },
     ],
   },
+  {
+    id: 'ia',
+    title: 'Inteligência Artificial',
+    color: '#a29bfe',
+    topics: [
+      { id: 'ia-historia', title: 'História da IA', summary: 'De Turing ao ChatGPT: regras, invernos, deep learning e por que agora', load: () => import('./modules/ia-historia') },
+      { id: 'ia-ml', title: 'Aprendizado de máquina', summary: 'Dados, treino, função de erro, gradiente, overfitting' },
+      { id: 'ia-redes-neurais', title: 'Redes neurais', summary: 'Neurônio, camadas, ativação, backpropagation, deep learning' },
+      { id: 'ia-transformers', title: 'Transformers e LLMs', summary: 'Tokens, embeddings, atenção, geração token a token, temperatura' },
+      { id: 'ia-fundacao', title: 'Modelos de fundação', summary: 'Pré-treino, fine-tuning, RLHF, leis de escala, prompting' },
+      { id: 'ia-rag-agentes', title: 'RAG e agentes', summary: 'Busca vetorial, janela de contexto, ferramentas, loop de agente' },
+      { id: 'ia-llmops', title: 'LLMOps', summary: 'Avaliação, custo, latência, cache, guardrails, monitoramento' },
+    ],
+  },
 ]
 
 export const allTopics = curriculum.flatMap((t) => t.topics.map((topic) => ({ ...topic, track: t })))
