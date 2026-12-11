@@ -79,14 +79,14 @@ export const curriculum: Track[] = [
     title: 'Mensageria e distribuídos',
     color: '#e17055',
     topics: [
-      { id: 'rabbitmq', title: 'RabbitMQ', summary: 'Exchanges, filas, ack/nack, dead-letter' },
+      { id: 'rabbitmq', title: 'RabbitMQ', summary: 'Exchanges, filas, ack/nack, dead-letter', load: () => import('./modules/rabbitmq') },
       {
         id: 'kafka',
         title: 'Kafka',
         summary: 'Tópicos, partições, offsets, consumer groups',
         load: () => import('./modules/kafka'),
       },
-      { id: 'padroes-distribuidos', title: 'Padrões distribuídos', summary: 'Idempotência, retry, circuit breaker, saga, outbox' },
+      { id: 'padroes-distribuidos', title: 'Padrões distribuídos', summary: 'Idempotência, retry, circuit breaker, saga, outbox', load: () => import('./modules/padroes-distribuidos') },
     ],
   },
   {
