@@ -881,3 +881,23 @@ textarea { background: #0b0d12; color: var(--text, #e8eaf3); border: 1px solid v
 .fd-opc small { color: #9aa0b4; } .fd-custo { font-size: .75rem; color: #fdcb6e; }
 .fd-opc .tag { background: var(--ok); color: #0b0d12; font-size: .65rem; padding: 1px 6px; border-radius: 6px; margin-left: 6px; }
 @media (max-width: 800px) { .fd-ab { grid-template-columns: 1fr; } }
+.rag-etapas { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.rag-et { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 5px 10px; font-size: .8rem; opacity: .45; transition: all .3s; }
+.rag-et.on { opacity: 1; border-color: #a29bfe; } .rag-et.cur { background: #2a2350; animation: glow 1s infinite; }
+.rag-grid { grid-template-columns: 1fr 1fr; align-items: start; }
+.rag-chunks { display: flex; flex-direction: column; gap: 5px; max-height: 420px; overflow-y: auto; margin-top: 6px; }
+.rag-ch { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: .8rem; transition: all .3s; }
+.rag-ch small { color: #9aa0b4; } .rag-ch.sel { border-color: var(--ok); background: #12301f; } .rag-ch.fraco { border-color: var(--warn); }
+.rag-score { display: grid; grid-template-columns: 1fr 40px; gap: 6px; align-items: center; margin-top: 3px; font-size: .72rem; }
+.rag-score .ds-bar span { background: #a29bfe; transition: width .6s; }
+.rag-prompt { white-space: pre-wrap; font-size: .74rem; }
+.ia-msg.rag-ok { border-color: var(--ok); } .ia-msg.rag-bad { border-color: var(--bad); }
+.ag-loop { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.ag-p { border-left: 3px solid; border-radius: 6px; padding: 6px 10px; background: var(--panel2); font-size: .84rem; }
+.ag-p small { font-weight: 700; font-size: .7rem; }
+.ag-p.pensa { border-color: #a29bfe; } .ag-p.acao { border-color: #fdcb6e; font-family: ui-monospace, monospace; } .ag-p.obs { border-color: #5b8def; font-family: ui-monospace, monospace; font-size: .76rem; }
+.ag-p.resp { border-color: var(--ok); background: #12301f; } .ag-p.alerta { border-color: var(--bad); background: #3a1620; animation: shake .5s; }
+.ag-ciclo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 10px; }
+.ag-no { border: 2px solid var(--line); border-radius: 20px; padding: 4px 10px; font-size: .78rem; transition: all .3s; }
+.ag-no.on { border-color: #fdcb6e; background: #3d3410; }
+.ag-volta { color: #9aa0b4; font-size: .75rem; }

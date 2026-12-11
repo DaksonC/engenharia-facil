@@ -120,7 +120,7 @@ export const curriculum: Track[] = [
       { id: 'ia-redes-neurais', title: 'Redes neurais', summary: 'Neurônio, camadas, ativação, backpropagation, deep learning', load: () => import('./modules/ia-redes-neurais') },
       { id: 'ia-transformers', title: 'Transformers e LLMs', summary: 'Tokens, embeddings, atenção, geração token a token, temperatura', load: () => import('./modules/ia-transformers') },
       { id: 'ia-fundacao', title: 'Modelos de fundação', summary: 'Pré-treino, fine-tuning, RLHF, leis de escala, prompting', load: () => import('./modules/ia-fundacao') },
-      { id: 'ia-rag-agentes', title: 'RAG e agentes', summary: 'Busca vetorial, janela de contexto, ferramentas, loop de agente' },
+      { id: 'ia-rag-agentes', title: 'RAG e agentes', summary: 'Busca vetorial, janela de contexto, ferramentas, loop de agente', load: () => import('./modules/ia-rag-agentes') },
       { id: 'ia-llmops', title: 'LLMOps', summary: 'Avaliação, custo, latência, cache, guardrails, monitoramento' },
     ],
   },
