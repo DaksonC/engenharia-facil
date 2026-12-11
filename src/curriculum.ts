@@ -48,9 +48,9 @@ export const curriculum: Track[] = [
         summary: 'Pilha, fila, árvore binária de busca, hash table, heap, grafo',
         load: () => import('./modules/estruturas'),
       },
-      { id: 'algoritmos', title: 'Algoritmos', summary: 'Big-O, ordenação, busca binária, BFS/DFS, Dijkstra, DP' },
-      { id: 'redes', title: 'Redes', summary: 'TCP/UDP, DNS, HTTP, TLS, REST vs gRPC vs WebSocket' },
-      { id: 'sistemas-operacionais', title: 'Sistemas operacionais', summary: 'Processos, threads, deadlock, race condition' },
+      { id: 'algoritmos', title: 'Algoritmos', summary: 'Big-O, ordenação, busca binária, BFS/DFS, Dijkstra, DP', load: () => import('./modules/algoritmos') },
+      { id: 'redes', title: 'Redes', summary: 'TCP/UDP, DNS, HTTP, TLS, REST vs gRPC vs WebSocket', load: () => import('./modules/redes') },
+      { id: 'sistemas-operacionais', title: 'Sistemas operacionais', summary: 'Processos, threads, deadlock, race condition', load: () => import('./modules/sistemas-operacionais') },
     ],
   },
   {
