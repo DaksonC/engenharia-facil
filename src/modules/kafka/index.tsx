@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Lesson, Log } from '../../components/Lesson'
+import { Termo } from '../../components/Termo'
 
 interface Msg {
   offset: number
@@ -198,7 +199,28 @@ function KafkaSim() {
 export default function Kafka() {
   return (
     <Lesson
-      intro="Kafka é um log distribuído: mensagens são gravadas em ordem, só com append, e ficam lá pelo tempo de retenção. Consumidores não apagam nada, só avançam um ponteiro (offset)."
+      intro={
+        <>
+          Kafka é uma plataforma de <Termo id="mensageria">mensageria</Termo> baseada num log distribuído: mensagens são gravadas em ordem num{' '}
+          <Termo id="topico">tópico</Termo>, divididas em <Termo id="particao">partições</Termo>, e ficam lá pelo tempo de retenção. Consumidores não
+          apagam nada, só avançam um ponteiro (<Termo id="offset">offset</Termo>). Vários <Termo id="consumer-group">consumer groups</Termo> podem ler os
+          mesmos dados, cada um no seu ritmo, e o atraso de cada um é o <Termo id="lag">lag</Termo>.
+        </>
+      }
+      iniciante={
+        <>
+          <p>
+            Imagine uma loja online. Cada pedido feito vira um lançamento num livro-razão que <i>nunca é apagado</i>. Vários setores precisam desse
+            livro: o faturamento emite a nota, o estoque separa o produto, o BI monta relatórios. Em vez de o site avisar cada setor (e esperar cada um
+            responder), ele só escreve no livro. Cada setor lê no seu ritmo e usa um marcador de página para lembrar onde parou.
+          </p>
+          <p>
+            Como o livro tem muito movimento, ele é dividido em vários volumes (partições), e cada funcionário do setor fica com um volume. Todos os
+            pedidos do mesmo cliente vão sempre para o mesmo volume, para não sair de ordem. Na simulação: produza alguns pedidos, depois clique em
+            consumir e veja os marcadores coloridos avançando.
+          </p>
+        </>
+      }
       simulations={[{ id: 'kafka', title: 'Cluster Kafka', render: () => <KafkaSim /> }]}
       resumo={
         <ul>

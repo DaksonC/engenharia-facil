@@ -1,4 +1,5 @@
 import { useState, type ReactNode } from 'react'
+import { useModo } from './Termo'
 
 export interface Simulation {
   id: string
@@ -8,6 +9,8 @@ export interface Simulation {
 
 interface LessonProps {
   intro: ReactNode
+  /** explicação com analogias, mostrada no modo iniciante */
+  iniciante?: ReactNode
   simulations: Simulation[]
   resumo: ReactNode
   pegadinhas: { pergunta: string; resposta: ReactNode }[]
@@ -15,7 +18,8 @@ interface LessonProps {
 
 type Tab = 'simular' | 'resumo' | 'pegadinhas'
 
-export function Lesson({ intro, simulations, resumo, pegadinhas }: LessonProps) {
+export function Lesson({ intro, iniciante, simulations, resumo, pegadinhas }: LessonProps) {
+  const modo = useModo()
   const [tab, setTab] = useState<Tab>('simular')
   const [simId, setSimId] = useState(simulations[0]?.id)
   const sim = simulations.find((s) => s.id === simId) ?? simulations[0]
@@ -23,6 +27,17 @@ export function Lesson({ intro, simulations, resumo, pegadinhas }: LessonProps) 
   return (
     <div className="lesson">
       <p className="intro">{intro}</p>
+      {iniciante && modo.iniciante && (
+        <div className="iniciante-box">
+          <div className="iniciante-title">🧑‍🏫 Para quem está começando</div>
+          {iniciante}
+        </div>
+      )}
+      {iniciante && !modo.iniciante && (
+        <button className="link-btn" onClick={modo.toggle}>
+          🧑‍🏫 Primeira vez vendo isso? Ligar o modo iniciante
+        </button>
+      )}
       <div className="tabs">
         <button className={tab === 'simular' ? 'active' : ''} onClick={() => setTab('simular')}>
           🎮 Simular

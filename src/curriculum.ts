@@ -17,6 +17,27 @@ export interface Track {
 
 export const curriculum: Track[] = [
   {
+    id: 'primeiros-passos',
+    title: 'Trilha 0 · Primeiros passos',
+    color: '#55efc4',
+    topics: [
+      { id: 'computador', title: 'Como o computador funciona', summary: 'CPU, memória, disco, sistema operacional, bits e bytes' },
+      {
+        id: 'internet',
+        title: 'Como a internet funciona',
+        summary: 'Cliente e servidor, DNS, IP, HTTP/HTTPS, códigos de status',
+        load: () => import('./modules/internet'),
+      },
+      {
+        id: 'logica',
+        title: 'Lógica de programação',
+        summary: 'Variáveis, condicionais, laços, executados passo a passo',
+        load: () => import('./modules/logica'),
+      },
+      { id: 'api', title: 'O que é uma API', summary: 'Pedidos e respostas entre sistemas, JSON, REST' },
+    ],
+  },
+  {
     id: 'fundamentos',
     title: 'Fundamentos',
     color: '#7c5cff',

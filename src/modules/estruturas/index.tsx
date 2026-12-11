@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Lesson, Log } from '../../components/Lesson'
+import { Termo } from '../../components/Termo'
 
 const rand = () => Math.floor(Math.random() * 99) + 1
 
@@ -316,7 +317,24 @@ function HashSim() {
 export default function EstruturasDeDados() {
   return (
     <Lesson
-      intro="Estruturas de dados são formas de organizar informação na memória. A escolha certa muda o custo de cada operação, e isso aparece em tudo: banco de dados, filas de mensagens, cache."
+      intro={
+        <>
+          Estruturas de dados são formas de organizar informação na memória. A escolha certa muda o custo de cada operação (medido em{' '}
+          <Termo id="big-o">Big-O</Termo>), e isso aparece em tudo: banco de dados, filas de mensagens, cache. Aqui você brinca com{' '}
+          <Termo id="pilha">pilha</Termo>, <Termo id="fila">fila</Termo>, <Termo id="arvore">árvore binária de busca</Termo> e{' '}
+          <Termo id="hash">hash table</Termo>.
+        </>
+      }
+      iniciante={
+        <>
+          <p>
+            Pense em como um escritório organiza papéis. Documentos empilhados na mesa (pilha): você sempre pega o de cima. Senhas de atendimento
+            (fila): quem chegou primeiro é atendido primeiro. Um arquivo com gavetas por letra (hash): você vai direto na gaveta "S" para achar
+            "Silva". Um jogo de "é maior ou menor?" (árvore): cada pergunta descarta metade das opções.
+          </p>
+          <p>Cada organização deixa algumas tarefas rápidas e outras lentas. Programar bem é escolher a organização certa para a tarefa.</p>
+        </>
+      }
       simulations={[
         { id: 'pilha', title: 'Pilha (LIFO)', render: () => <PilhaSim /> },
         { id: 'fila', title: 'Fila (FIFO)', render: () => <FilaSim /> },
